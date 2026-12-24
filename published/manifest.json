@@ -1,0 +1,57 @@
+{
+  "publications": {
+    "4c3bbdb6-e33b-403a-b365-cc7763e695c2": {
+      "asPublished": false,
+      "contentHash": "1ff2ee7f3fceb596cf76dee369f227fc69057cc5784f7c1119478567cf762afb",
+      "dataFile": "2026/irish-sailing-keelboat-champion-s-cup.sailscoring.json",
+      "name": "Irish Sailing Keelboat Champion's Cup",
+      "pages": [
+        "2026/keelboat-champions-cup/standings.html",
+        "2026/keelboat-champions-cup/race-results.html",
+        "2026/keelboat-champions-cup/fleet-assignments.html",
+        "2026/keelboat-champions-cup/scoring-notes.html",
+        "2026/keelboat-champions-cup/entries.html"
+      ],
+      "publishedAt": "2026-10-11T13:58:19.105Z",
+      "seriesId": "38aee056-b546-4c7f-a8ec-3e3a7016df8f",
+      "slug": "2026",
+      "status": "published"
+    },
+    "b1a66071-2742-435c-8e8e-7291ecc9ac2d": {
+      "asPublished": false,
+      "contentHash": "d10b6ce1589ee76a9314c5b6d6b93e2b4fdd13cc88eac7624f4e623f351d21ab",
+      "dataFile": "2026/irish-sailing-dinghy-champions-cup-2026.sailscoring.json",
+      "name": "Irish Sailing Dinghy Champions' Cup 2026",
+      "pages": [
+        "2026/dinghy-champions-cup/standings.html",
+        "2026/dinghy-champions-cup/race-results.html",
+        "2026/dinghy-champions-cup/fleet-assignments.html",
+        "2026/dinghy-champions-cup/scoring-notes.html",
+        "2026/dinghy-champions-cup/entries.html"
+      ],
+      "publishedAt": "2026-10-08T14:08:39.854Z",
+      "seriesId": "625511bd-53be-47d9-a144-516cddba56b9",
+      "slug": "2026",
+      "status": "published"
+    },
+    "dcf5056e-24fa-4709-b34d-4c7d6608e695": {
+      "asPublished": false,
+      "contentHash": "a61967ad928c1fa52283c1eb5bfd9b887f1a9566d80ec36959c5d5104b9eb3c8",
+      "dataFile": "2026/irish-sailing-junior-champions-cup-2026.sailscoring.json",
+      "name": "Irish Sailing Junior Champions' Cup 2026",
+      "pages": [
+        "2026/junior-champions-cup/standings.html",
+        "2026/junior-champions-cup/race-results.html",
+        "2026/junior-champions-cup/fleet-assignments.html",
+        "2026/junior-champions-cup/scoring-notes.html",
+        "2026/junior-champions-cup/entries.html"
+      ],
+      "publishedAt": "2026-09-30T22:13:54.751Z",
+      "seriesId": "eb27da56-6a56-428e-b770-1a82b5a11b49",
+      "slug": "2026",
+      "status": "published"
+    }
+  },
+  "version": 1,
+  "workspace": "irishsailing"
+}
